@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <title>Indian Navigator — Feedback</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="feedback">
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Indian Navigator</h1>
+        <p>Submit feedback and see live rating stats from localStorage</p>
+      </div>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="uidupd2.html">Home</a>
+        <a class="nav-link" href="newbooking2.html">Booking</a>
+        <a class="nav-link" href="newcancellation2.html">Cancellation</a>
+        <a class="nav-link" href="newbaggage2.html">Baggage</a>
+        <a class="nav-link active" href="newfeedback2.html">Feedback</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="form-panel">
+        <h2>Feedback Form</h2>
+        <p style="color:var(--muted);font-size:13px;margin-top:4px;">
+          Your responses are stored locally in your browser and used to calculate average ratings.
+        </p>
+
+        <form id="feedback-form" class="form-grid" novalidate>
+          <div>
+            <label for="name">Your Name*</label>
+            <input type="text" id="name" name="name" required placeholder="Full name">
+          </div>
+
+          <div>
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+
+          <div>
+            <label for="rating">Rating*</label>
+            <select id="rating" name="rating" required>
+              <option value="">Select rating</option>
+              <option>5 - Excellent</option>
+              <option>4 - Good</option>
+              <option>3 - Average</option>
+              <option>2 - Poor</option>
+              <option>1 - Terrible</option>
+            </select>
+          </div>
+
+          <div class="full-row">
+            <label for="message">Feedback*</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell us what worked and what didn't"></textarea>
+          </div>
+
+          <div class="full-row">
+            <label style="font-size:13px;">
+              <input type="checkbox" id="subscribe" name="subscribe" style="margin-right:6px;">
+              Subscribe to future updates / announcements
+            </label>
+          </div>
+
+          <div class="full-row">
+            <button class="btn" type="submit">Submit Feedback</button>
+          </div>
+
+          <div class="full-row">
+            <div id="form-status" class="form-status" aria-live="polite"></div>
+          </div>
+
+          <div class="full-row">
+            <div id="feedback-summary" class="card-output" aria-live="polite"></div>
+          </div>
+
+          <div class="full-row">
+            <div id="feedback-stats" class="card-output" aria-live="polite"></div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      2025 INDIA COMPANION — All rights reserved.
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <title>Indian Navigator — Cancellation</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cancellation">
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Indian Navigator</h1>
+        <p>Cancel previously created bookings by PNR</p>
+      </div>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="uidupd2.html">Home</a>
+        <a class="nav-link" href="newbooking2.html">Booking</a>
+        <a class="nav-link active" href="newcancellation2.html">Cancellation</a>
+        <a class="nav-link" href="newbaggage2.html">Baggage</a>
+        <a class="nav-link" href="newfeedback2.html">Feedback</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="form-panel">
+        <h2>Cancel a Booking</h2>
+        <p style="color:var(--muted);font-size:13px;margin-top:4px;">
+          Enter the same PNR that was generated on the booking page. Data is matched from localStorage.
+        </p>
+
+        <form id="cancellation-form" class="form-grid" novalidate>
+          <div>
+            <label for="name">Passenger Name (optional, for verification)</label>
+            <input type="text" id="name" name="name" placeholder="Full name (optional)">
+          </div>
+
+          <div>
+            <label for="flight">Flight Number (optional)</label>
+            <input type="text" id="flight" name="flight" placeholder="e.g., 6E 123">
+          </div>
+
+          <div class="full-row">
+            <label for="booking">Booking Reference / PNR*</label>
+            <input type="text" id="booking" name="booking" placeholder="PNR generated earlier" required>
+          </div>
+
+          <div class="full-row">
+            <label for="reason">Reason for Cancellation (optional)</label>
+            <textarea id="reason" name="reason" rows="3" placeholder="Short reason (optional)"></textarea>
+          </div>
+
+          <div class="full-row">
+            <button class="btn" type="submit">Confirm Cancellation</button>
+          </div>
+
+          <div class="full-row">
+            <div id="form-status" class="form-status" aria-live="polite"></div>
+          </div>
+
+          <div class="full-row">
+            <div id="cancellation-summary" class="card-output" aria-live="polite"></div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      2025 INDIA COMPANION — All rights reserved.
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <title>Indian Navigator — Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Indian Navigator</h1>
+        <p>INDIA COMPANION — Manage bookings, cancellations, baggage & feedback</p>
+      </div>
+      <nav aria-label="Main navigation">
+        <a class="nav-link active" href="uidupd2.html">Home</a>
+        <a class="nav-link" href="newbooking2.html">Booking</a>
+        <a class="nav-link" href="newcancellation2.html">Cancellation</a>
+        <a class="nav-link" href="newbaggage2.html">Baggage</a>
+        <a class="nav-link" href="newfeedback2.html">Feedback</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h2 class="hero-title">Welcome to Indian Navigator</h2>
+        <p class="hero-sub">
+          A single portal to simulate airline workflows — book flights, cancel trips,
+          report baggage issues, and share feedback. All stored in your own browser using localStorage.
+        </p>
+      </section>
+
+      <section class="grid-cards" aria-label="Main features">
+        <a class="card" href="newbooking2.html">
+          <h3>Book a Flight</h3>
+          <p>Create a booking with a generated PNR and view a ticket-style summary.</p>
+        </a>
+        <a class="card" href="newcancellation2.html">
+          <h3>Cancel Booking</h3>
+          <p>Cancel bookings by PNR and see a cancellation confirmation card.</p>
+        </a>
+        <a class="card" href="newbaggage2.html">
+          <h3>Baggage Support</h3>
+          <p>File baggage claims and optionally link them to your booking.</p>
+        </a>
+        <a class="card" href="newfeedback2.html">
+          <h3>Feedback & Ratings</h3>
+          <p>Submit feedback and see live average rating stats.</p>
+        </a>
+      </section>
+
+      <section style="margin-top:30px;">
+        <h3 style="margin:0 0 10px;">Sample Live Flight Status (Static)</h3>
+        <div class="table-wrap">
+          <table aria-label="Flight status table">
+            <thead>
+              <tr>
+                <th>Airline</th>
+                <th>Flight</th>
+                <th>Route</th>
+                <th>Departure</th>
+                <th>Arrival</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Emirates</td>
+                <td>EK 1759</td>
+                <td>DEL → DXB</td>
+                <td>08:45</td>
+                <td>11:00</td>
+                <td><span class="status-chip on">On Time</span></td>
+              </tr>
+              <tr>
+                <td>Qatar Airways</td>
+                <td>QR 902</td>
+                <td>BOM → DOH</td>
+                <td>09:20</td>
+                <td>11:40</td>
+                <td><span class="status-chip boarding">Boarding</span></td>
+              </tr>
+              <tr>
+                <td>Air India</td>
+                <td>AI 306</td>
+                <td>BLR → LHR</td>
+                <td>14:30</td>
+                <td>19:20</td>
+                <td><span class="status-chip delayed">Delayed</span></td>
+              </tr>
+              <tr>
+                <td>IndiGo</td>
+                <td>6E 567</td>
+                <td>MAA → DEL</td>
+                <td>18:10</td>
+                <td>20:30</td>
+                <td><span class="status-chip departed">Departed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      2025 INDIA COMPANION — All rights reserved.
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

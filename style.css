@@ -1,0 +1,271 @@
+/* ===========================
+   GLOBAL VARIABLES
+=========================== */
+:root {
+  --primary: #0d1b2a;
+  --secondary: #1b263b;
+  --accent: #e0e1dd;
+  --highlight: #415a77;
+  --action: #778da9;
+  --muted: rgba(224, 225, 221, 0.65);
+  --glass: rgba(255,255,255,0.04);
+  --glass-2: rgba(255,255,255,0.08);
+  --card-shadow: 0 12px 40px rgba(0,0,0,0.45);
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-sm: 6px;
+  --transition-fast: 0.18s ease-in-out;
+}
+
+/* ===========================
+   BASE
+=========================== */
+html, body {
+  margin: 0;
+  font-family: "Space Grotesk", Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background: linear-gradient(160deg, var(--primary), #071227);
+  color: var(--accent);
+  height: 100%;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.container {
+  width: 94%;
+  max-width: 1080px;
+  margin: auto;
+  padding: 20px 0 40px;
+}
+
+/* ===========================
+   HEADER / NAVIGATION
+=========================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.brand h1 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 26px;
+}
+
+.brand p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+}
+
+.nav-link {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--glass);
+  transition: var(--transition-fast);
+  border: 1px solid transparent;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  background: var(--highlight);
+  border-color: var(--glass-2);
+}
+
+/* ===========================
+   HERO SECTION (HOME)
+=========================== */
+.hero {
+  padding: 32px 24px;
+  background: var(--glass);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: var(--card-shadow);
+}
+
+.hero-title {
+  margin: 0 0 8px;
+  font-size: 36px;
+  color: var(--accent);
+}
+
+.hero-sub {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ===========================
+   GRID CARDS
+=========================== */
+.grid-cards {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  background: var(--glass);
+  transition: var(--transition-fast);
+  border: 1px solid var(--glass-2);
+  box-shadow: var(--card-shadow);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  background: var(--highlight);
+}
+
+.card h3 {
+  margin: 12px 0 4px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ===========================
+   FORMS
+=========================== */
+.form-panel {
+  padding: 24px;
+  background: var(--glass);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--card-shadow);
+}
+
+.form-grid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+label {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  background: rgba(255,255,255,0.08);
+  color: var(--accent);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+button.btn {
+  padding: 12px 20px;
+  background: var(--highlight);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: 14px;
+  transition: var(--transition-fast);
+  width: 100%;
+}
+
+button.btn:hover {
+  background: var(--action);
+}
+
+/* ===========================
+   STATUS BOX
+=========================== */
+.form-status {
+  display: none;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  margin-top: 4px;
+  font-size: 13px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid transparent;
+}
+
+.form-status.ok {
+  border-color: #34d399;
+  color: #34d399;
+}
+
+.form-status.error {
+  border-color: #f87171;
+  color: #f87171;
+}
+
+/* ===========================
+   CARD OUTPUT
+=========================== */
+.card-output {
+  margin-top: 16px;
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  background: var(--glass-2);
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow: var(--card-shadow);
+}
+
+.card-output h4 {
+  margin: 0 0 8px;
+  color: var(--highlight);
+  font-size: 18px;
+}
+
+.card-output .muted {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* ===========================
+   TABLES (HOME PAGE FLIGHT STATUS)
+=========================== */
+.table-wrap {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  padding: 12px;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.status-chip {
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+}
+
+.status-chip.on { background: #22c55e44; color: #22c55e; }
+.status-chip.delayed { background: #ef444444; color: #ef4444; }
+.status-chip.boarding { background: #3b82f644; color: #3b82f6; }
+.status-chip.departed { background: #a78bfa44; color: #a78bfa; }
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+  margin-top: 32px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
